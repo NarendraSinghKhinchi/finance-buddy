@@ -1,0 +1,43 @@
+date,description,amount,category
+2026-09-01,Monthly salary - Acme Corp,4200.00,Income
+2026-09-01,Rent - Maple Apartments,-1250.00,Rent
+2026-09-03,FreshMart groceries,-86.40,Groceries
+2026-09-05,City Metro card top-up,-40.00,Transport
+2026-09-07,Luigi's Pizzeria,-32.50,Food
+2026-09-09,PowerGrid electricity bill,-74.20,Utilities
+2026-09-12,StreamFlix subscription,-15.99,Entertainment
+2026-09-14,FreshMart groceries,-102.75,Groceries
+2026-09-17,Bean There Coffee,-6.80,Food
+2026-09-20,UrbanWear clothing,-59.90,Shopping
+2026-09-22,RideNow taxi,-18.30,Transport
+2026-09-25,Sushi Corner,-41.00,Food
+2026-09-28,Cinema City tickets,-24.00,Entertainment
+2026-10-01,Monthly salary - Acme Corp,4200.00,Income
+2026-10-01,Rent - Maple Apartments,-1250.00,Rent
+2026-10-02,FreshMart groceries,-94.10,Groceries
+2026-10-04,City Metro card top-up,-40.00,Transport
+2026-10-06,Bean There Coffee,-7.20,Food
+2026-10-08,Taco Fiesta,-27.60,Food
+2026-10-10,PowerGrid electricity bill,-81.55,Utilities
+2026-10-11,QuickNet internet,-45.00,Utilities
+2026-10-12,StreamFlix subscription,-15.99,Entertainment
+2026-10-15,GadgetHub headphones,-129.00,Shopping
+2026-10-16,FreshMart groceries,-110.30,Groceries
+2026-10-19,Luigi's Pizzeria,-35.80,Food
+2026-10-23,RideNow taxi,-22.70,Transport
+2026-10-26,Freelance design project,650.00,Income
+2026-10-29,Burger Barn,-19.40,Food
+2026-11-01,Monthly salary - Acme Corp,4200.00,Income
+2026-11-01,Rent - Maple Apartments,-1250.00,Rent
+2026-11-03,FreshMart groceries,-88.65,Groceries
+2026-11-04,City Metro card top-up,-40.00,Transport
+2026-11-06,Sushi Corner,-46.20,Food
+2026-11-09,PowerGrid electricity bill,-79.10,Utilities
+2026-11-11,QuickNet internet,-45.00,Utilities
+2026-11-12,StreamFlix subscription,-15.99,Entertainment
+2026-11-14,BookNook novels,-28.50,Shopping
+2026-11-17,FreshMart groceries,-97.25,Groceries
+2026-11-20,Bean There Coffee,-6.80,Food
+2026-11-22,Concert Hall tickets,-85.00,Entertainment
+2026-11-25,Taco Fiesta,-31.90,Food
+2026-11-27,RideNow taxi,-16.40,Transport
