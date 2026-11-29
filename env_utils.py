@@ -1,7 +1,4 @@
-# env_utils.py
-# this utility will check a students setup to verify it has
-# packages loaded, python and or node installed and api keys available
-# it references the pyproject.toml file and example.env for requirements
+
 
 # ========== STANDARD LIBRARY IMPORTS ONLY (no external dependencies) ==========
 import os
